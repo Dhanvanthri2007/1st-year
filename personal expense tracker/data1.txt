@@ -1,0 +1,2 @@
+Expense 25633 2500.00 food
+Income 350000 3500002.00 salary
